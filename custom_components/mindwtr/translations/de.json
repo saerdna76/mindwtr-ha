@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mindwtr",
+        "data": {
+          "url": "Server-URL (https://…)",
+          "token": "Sync-Token",
+          "name": "Verbindungsname (z. B. Privat)"
+        },
+        "data_description": {
+          "name": "Gib nur den Namen ein, z. B. „Privat“. Mindwtr ergänzt automatisch das Präfix „Mindwtr“ und den Status, z. B. „Mindwtr Privat Eingang“."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Mindwtr",
+        "data": {
+          "token": "Sync-Token"
+        }
+      },
+      "reconfigure": {
+        "title": "Mindwtr",
+        "data": {
+          "name": "Verbindungsname (z. B. Privat)"
+        },
+        "data_description": {
+          "name": "Gib nur den Namen ein, z. B. „Privat“. Mindwtr ergänzt automatisch das Präfix „Mindwtr“ und den Status, z. B. „Mindwtr Privat Eingang“."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Token ungültig",
+      "invalid_url": "HTTPS-Adresse erforderlich",
+      "cannot_connect": "Aufgaben konnten nicht geladen werden",
+      "invalid_name": "Bitte einen eindeutigen Namen eingeben"
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet",
+      "reauth_successful": "Token aktualisiert",
+      "reconfigure_successful": "Name aktualisiert"
+    }
+  },
+  "services": {
+    "set_status": {
+      "name": "Status ändern",
+      "description": "Aufgabe verschieben",
+      "fields": {
+        "uid": {
+          "name": "Task UID"
+        },
+        "status": {
+          "name": "Status"
+        }
+      }
+    }
+  }
+}
